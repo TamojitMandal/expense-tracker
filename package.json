@@ -4,6 +4,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cd frontend/expense-tracker && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
     "build": "cd frontend/expense-tracker && npm install --include=dev && npm run build && cp -r ./dist ../../backend/dist && cd ../../backend && npm install",
     "start": "cd backend && npm start"
   },
